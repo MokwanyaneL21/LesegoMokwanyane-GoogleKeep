@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Google Sans', Roboto, sans-serif;
+  background-color: #202124;
+  color: #e8eaed;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .form-container {
+    margin-left: 16px;
+    margin-right: 16px;
+    width: auto;
+  }
+
+  .notes {
+    margin-left: 0;
+    columns: 2;
+    padding: 16px;
+  }
+
+  .navbar {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .notes {
+    columns: 1;
+  }
+}
